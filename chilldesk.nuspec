@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chocolatey Community package for ChillDesk. Version, URL and checksum are set by update.sh on each release. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>chilldesk</id>
+    <version>2.1.0</version>
+    <packageSourceUrl>https://github.com/JabrailShahbazov/chilldesk-chocolatey</packageSourceUrl>
+    <owners>ChillDesk</owners>
+    <title>ChillDesk</title>
+    <authors>TOORX LTD (ChillDesk)</authors>
+    <projectUrl>https://chilldesk.app</projectUrl>
+    <iconUrl>https://chilldesk.app/icon-512.png</iconUrl>
+    <copyright>TOORX LTD</copyright>
+    <licenseUrl>https://chilldesk.app/eula</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://chilldesk.app/faq</docsUrl>
+    <bugTrackerUrl>https://chilldesk.app/support</bugTrackerUrl>
+    <tags>chilldesk live-wallpaper animated-wallpaper wallpaper desktop-customization desktop-pet winter snow aquarium space cherry-blossom</tags>
+    <summary>A desktop app that paints a living scene behind your desktop icons: a winter village, deep space, an aquarium and a cherry tree.</summary>
+    <description><![CDATA[ChillDesk paints a living scene behind your desktop icons on Windows and Mac. Four worlds come with every key: Winter Vale (a winter village with a Christmas mode), Cosmos (deep space), Aquarium (a planted fish tank) and Sakura (an old cherry tree in bloom by a lake). In the Vale, villagers walk the snow and you can pick them up and throw them. Snow falls and settles on the top edges of your open windows, and the sky follows your clock from dawn to night. It is drawn in real time, not a looping video: it draws nothing while nothing moves, at most 30 frames a second while it does, and pauses when a window covers the desktop or the screen locks.
+
+## Commercial software: a license key is required
+ChillDesk is paid software. This package installs the app, but the scene runs only after you activate it with a license key bought at [chilldesk.app/pricing](https://chilldesk.app/pricing). There is no free trial. One-time purchase with every future update included, no subscription: Solo covers one computer, Home up to five computers in one household.
+
+## Features
+- Four painted worlds drawn live behind the desktop icons: Winter Vale, Cosmos, Aquarium, Sakura
+- Villagers you can pick up and throw
+- Snow that settles on the top edges of open windows
+- The sky follows your clock from dawn to night
+- Settings > Network lists every network call the app makes
+- No account, no telemetry, no analytics
+
+## Package notes
+- Windows 10 (1809 or later) or Windows 11, 64-bit.
+- The installer is per user: it installs to `%LOCALAPPDATA%\Programs\ChillDesk` of the account that runs Chocolatey and needs no administrator rights. Run `choco install chilldesk` from the account that will use ChillDesk.
+- The app updates itself after activation (signed update manifest); this package is also updated with every release.
+- Help: [chilldesk.app/faq](https://chilldesk.app/faq), contact: support@chilldesk.app
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
