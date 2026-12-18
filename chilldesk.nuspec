@@ -16,6 +16,7 @@
     <docsUrl>https://chilldesk.app/faq</docsUrl>
     <bugTrackerUrl>https://chilldesk.app/support</bugTrackerUrl>
     <tags>chilldesk live-wallpaper animated-wallpaper wallpaper desktop-customization desktop-pet winter snow aquarium space cherry-blossom</tags>
+    <releaseNotes>https://chilldesk.app/changelog</releaseNotes>
     <summary>A desktop app that paints a living scene behind your desktop icons: a winter village, deep space, an aquarium and a cherry tree.</summary>
     <description><![CDATA[ChillDesk paints a living scene behind your desktop icons on Windows and Mac. Four worlds come with every key: Winter Vale (a winter village with a Christmas mode), Cosmos (deep space), Aquarium (a planted fish tank) and Sakura (an old cherry tree in bloom by a lake). In the Vale, villagers walk the snow and you can pick them up and throw them. Snow falls and settles on the top edges of your open windows, and the sky follows your clock from dawn to night. It is drawn in real time, not a looping video: it draws nothing while nothing moves, at most 30 frames a second while it does, and pauses when a window covers the desktop or the screen locks.
 
@@ -34,7 +35,7 @@ ChillDesk is paid software. This package installs the app, but the scene runs on
 - Windows 10 (1809 or later) or Windows 11, 64-bit.
 - The installer is per user: it installs to `%LOCALAPPDATA%\Programs\ChillDesk` of the account that runs Chocolatey and needs no administrator rights. Run `choco install chilldesk` from the account that will use ChillDesk.
 - The app updates itself after activation (signed update manifest); this package is also updated with every release.
-- Help: [chilldesk.app/faq](https://chilldesk.app/faq), contact: support@chilldesk.app
+- Help and contact: [chilldesk.app/faq](https://chilldesk.app/faq) and [chilldesk.app/support](https://chilldesk.app/support)
 ]]></description>
   </metadata>
   <files>
